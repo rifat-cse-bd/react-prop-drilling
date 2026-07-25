@@ -1,0 +1,24 @@
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* padding: 15px; */
+}
+
+/* .left{
+    margin-left: 50px;
+}
+
+.right{
+    margin-right: 50px;
+} */
+
+.right ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}

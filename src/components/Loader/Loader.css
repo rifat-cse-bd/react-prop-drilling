@@ -1,0 +1,15 @@
+.my-loader{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: red; */
+    margin-top: 200px;
+}
+
+
+.loading.loading-spinner {
+  width: 100px;
+  height: 100px;
+}

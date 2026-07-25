@@ -1,0 +1,9 @@
+.resolved-task{
+    background-color: #E0E7FF;
+    padding: 5px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    width: 95%;
+    margin-bottom: 10px;
+}
